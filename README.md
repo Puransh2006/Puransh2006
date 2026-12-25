@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Ayush Kumar 👋
 
-<!--
-**Puransh2006/Puransh2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Sc. (Hons.) Computer Science student at Bhaskaracharya College of Applied Sciences, University of Delhi. I build AI-powered and web applications.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [LearnMate AI](https://github.com/Puransh2006/learning-companion)
+A study companion that answers from your own notes with citations, analyses past papers, runs quizzes and plans exam preparation.
+
+`Python` `Gemini API` `RAG` `FAISS` `Gradio`
+
+## Skills
+
+- **Languages:** Python, C++, JavaScript
+- **Web:** HTML5, CSS3
+- **Data:** MySQL, Excel, Power BI
+- **AI:** Generative AI, RAG, embeddings
+
+## Open to
+
+Internships in AI application development, Python development and data analysis.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/ayush-kumar-0094b7264)
