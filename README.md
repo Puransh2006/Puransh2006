@@ -33,7 +33,7 @@
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logoColor=white&logo=python) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logoColor=white&logo=cplusplus) ![JavaScript](https://img.shields.io/badge/JavaScript-B8860B?style=for-the-badge&logoColor=white&logo=javascript) ![Java](https://img.shields.io/badge/Java-E34F26?style=for-the-badge&logoColor=white&logo=html5)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logoColor=white&logo=python) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logoColor=white&logo=cplusplus) ![JavaScript](https://img.shields.io/badge/JavaScript-B8860B?style=for-the-badge&logoColor=white&logo=javascript) ![Java](https://img.shields.io/badge/Java-E34F26?style=for-the-badge&logoColor=white&logo=html5) ![XML](https://img.shields.io/badge/XML-005C84?style=for-the-badge&logoColor=white)
 
 **Web and data**
 
