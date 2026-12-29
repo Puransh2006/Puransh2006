@@ -33,11 +33,11 @@
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logoColor=white&logo=python) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logoColor=white&logo=cplusplus) ![JavaScript](https://img.shields.io/badge/JavaScript-B8860B?style=for-the-badge&logoColor=white&logo=javascript) ![Java](https://img.shields.io/badge/Java-E34F26?style=for-the-badge&logoColor=white&logo=html5) ![XML](https://img.shields.io/badge/XML-005C84?style=for-the-badge&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logoColor=white&logo=python) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logoColor=white&logo=cplusplus) ![JavaScript](https://img.shields.io/badge/JavaScript-B8860B?style=for-the-badge&logoColor=white&logo=javascript) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logoColor=white&logo=openjdk) ![XML](https://img.shields.io/badge/XML-005C84?style=for-the-badge&logoColor=white)
 
 **Web and data**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logoColor=white&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logoColor=white&logo=mysql) ![Power BI](https://img.shields.io/badge/Power_BI-9A7D0A?style=for-the-badge&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logoColor=white&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logoColor=white&logo=mysql) ![Power BI](https://img.shields.io/badge/Power_BI-9A7D0A?style=for-the-badge&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 **AI and tools**
 
